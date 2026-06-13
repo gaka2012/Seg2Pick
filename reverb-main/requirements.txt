@@ -1,0 +1,13 @@
+torch
+matplotlib
+pytorch-lightning
+pycocotools
+label-studio
+h5py
+wandb
+segmentation_models_pytorch
+ipykernel
+jupyter
+autoreload
+torcheval
+obspy

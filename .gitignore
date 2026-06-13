@@ -1,0 +1,33 @@
+.git/
+.git-real/
+.agents/
+.codex/
+__pycache__/
+*.pyc
+*.pdf
+*.png
+
+# Local data, model checkpoints, and training logs.
+best_model/
+checkpoints/
+data/
+logs/
+wandb/
+
+# Generated labeling / prediction artifacts.
+day_*_annotated.svg
+fixed_points.txt
+
+# Large scientific / model artifacts.
+*.ckpt
+*.wandb
+*.mseed
+*.h5
+*.gz
+*.ipynb
+
+# Unused upstream examples/notebooks from the bundled reverb source.
+reverb-main/examples/
+reverb-main/iReverb.ipynb
+reverb-main/psds_exploration/
+reverb-main/segmentation/
