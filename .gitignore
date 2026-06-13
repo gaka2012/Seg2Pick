@@ -25,6 +25,8 @@ fixed_points.txt
 *.h5
 *.gz
 *.ipynb
+id_ed25519_github
+id_ed25519_github.pub
 
 # Unused upstream examples/notebooks from the bundled reverb source.
 reverb-main/examples/
